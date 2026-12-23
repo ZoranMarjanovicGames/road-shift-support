@@ -1,5 +1,5 @@
-#Privacy Policy for Road Shift
-Last updated: October 11, 2026
+# Privacy Policy for Road Shift
+Last updated: December 23, 2026
 
 Road Shift is a free app made by Zoran Marjanovic ("I", "me"). This policy
 explains what data the app handles and why.
@@ -12,7 +12,8 @@ device and are never sent to me. Deleting the app deletes them.
 ADVERTISING (GOOGLE ADMOB)
 Road Shift shows ads through Google AdMob. To serve and measure ads, Google
 may collect and process:
-- Device identifiers (such as the Advertising Identifier, IDFA)
+- Device identifiers (the app no longer asks for the Advertising
+  Identifier, IDFA)
 - Coarse location (derived from your IP address)
 - Usage data (product interaction, advertising data)
 - Diagnostics (crash and performance data)
@@ -23,11 +24,12 @@ required to protect it at least as well as described here. See:
   https://policies.google.com/technologies/partner-sites
 
 TRACKING AND YOUR CHOICES
-- On iOS, the app asks your permission before your Advertising Identifier
-  may be used to track you across other companies' apps and websites. If you
-  choose "Ask App Not to Track", ads are still shown, but they are not
-  personalized with that identifier. You can change this at any time in
-  iOS Settings > Privacy & Security > Tracking.
+- Road Shift does not ask for permission to track you. Without that
+  permission, iOS does not give the app or Google your Advertising
+  Identifier, so ads are not personalized with it.
+- Older versions did ask. If you allowed it back then, iOS may still
+  remember your answer. You can turn it off at any time in iOS Settings >
+  Privacy & Security > Tracking.
 - In the EEA, the UK and Switzerland, the app asks for your consent before
   personalized ads are shown. You can review or withdraw your consent at any
   time in the game: Settings > Credits & Data > Ad Privacy.
